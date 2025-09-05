@@ -1,0 +1,14 @@
+C:\Users\CHatch\source\repos\CandyLandSimulator\bin\Debug\net9.0\CandyLandSimulator.exe
+C:\Users\CHatch\source\repos\CandyLandSimulator\bin\Debug\net9.0\CandyLandSimulator.deps.json
+C:\Users\CHatch\source\repos\CandyLandSimulator\bin\Debug\net9.0\CandyLandSimulator.runtimeconfig.json
+C:\Users\CHatch\source\repos\CandyLandSimulator\bin\Debug\net9.0\CandyLandSimulator.dll
+C:\Users\CHatch\source\repos\CandyLandSimulator\bin\Debug\net9.0\CandyLandSimulator.pdb
+C:\Users\CHatch\source\repos\CandyLandSimulator\obj\Debug\net9.0\CandyLandSimulator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\CHatch\source\repos\CandyLandSimulator\obj\Debug\net9.0\CandyLandSimulator.AssemblyInfoInputs.cache
+C:\Users\CHatch\source\repos\CandyLandSimulator\obj\Debug\net9.0\CandyLandSimulator.AssemblyInfo.cs
+C:\Users\CHatch\source\repos\CandyLandSimulator\obj\Debug\net9.0\CandyLandSimulator.csproj.CoreCompileInputs.cache
+C:\Users\CHatch\source\repos\CandyLandSimulator\obj\Debug\net9.0\CandyLandSimulator.dll
+C:\Users\CHatch\source\repos\CandyLandSimulator\obj\Debug\net9.0\refint\CandyLandSimulator.dll
+C:\Users\CHatch\source\repos\CandyLandSimulator\obj\Debug\net9.0\CandyLandSimulator.pdb
+C:\Users\CHatch\source\repos\CandyLandSimulator\obj\Debug\net9.0\CandyLandSimulator.genruntimeconfig.cache
+C:\Users\CHatch\source\repos\CandyLandSimulator\obj\Debug\net9.0\ref\CandyLandSimulator.dll
